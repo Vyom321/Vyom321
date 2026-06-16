@@ -14,12 +14,10 @@
 ### 🙋‍♂️ About Me
 
 - 🎓 B.Tech AIML — Batch 2022–2026
-- 📚 Currently preparing for **GATE DA 2027**
-- 🪖 Appeared for **AFCAT 2026**
 - 🔨 Building **NexaWallet** — an AI-powered conversational crypto wallet
 - 🌱 Learning **LangChain, RAG, FastAPI, Web3**
 - 💡 Interested in AI/ML, Full Stack, and GenAI applications
-- 📍 Bareilly, Uttar Pradesh
+- 📍 Saharanpur, Uttar Pradesh
 
 ---
 
@@ -82,7 +80,6 @@
 ### 🎯 Currently
 
 ```text
-📚 GATE DA 2027      ████████████░░░░░░   Preparing
 🔨 NexaWallet        ████░░░░░░░░░░░░░░   Building
 💻 LeetCode          ███░░░░░░░░░░░░░░░   30-day plan
 🌐 Open to Internship ✅ 6 months preferred
